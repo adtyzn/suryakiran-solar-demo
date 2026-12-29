@@ -1,0 +1,8 @@
+.env*
+image.zip
+shots/
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+.venv/

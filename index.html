@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rooftop Solar in Ahmedabad — Save with ₹78,000 PM Surya Ghar Subsidy</title>
+<meta name="description" content="Rooftop solar in Ahmedabad with ₹78,000 PM Surya Ghar subsidy. 3kW from ₹87,000 net, ~3-year payback, DISCOM net-metering handled end-to-end. Calculate your savings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"SuryaKiran Solar","description":"MNRE-registered rooftop solar installer in Ahmedabad serving residential and small commercial rooftops.","telephone":"+91-98XXX-XXXXX","address":{"@type":"PostalAddress","addressLocality":"Ahmedabad","addressRegion":"Gujarat","addressCountry":"IN"},"areaServed":["Ahmedabad","Gandhinagar","Sanand","Bopal","Vatva"],"priceRange":"₹₹"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What if part of my roof stays in shadow?","acceptedAnswer":{"@type":"Answer","text":"We map shade during the free site survey. Panels are placed on the sunniest zone, and string sizing is adjusted so one shaded panel does not drag down the rest."}},
+{"@type":"Question","name":"How much maintenance and cleaning does it need?","acceptedAnswer":{"@type":"Answer","text":"Clean the panels yourself with soft water twice a month, or use the 5-year free maintenance visit included with your installation."}},
+{"@type":"Question","name":"Will solar panels cause roof leakage or require drilling?","acceptedAnswer":{"@type":"Answer","text":"No. We use a no-drill, ballast-mounted structure on concrete terraces, certified for wind loads up to 160 km/h."}},
+{"@type":"Question","name":"What happens if I shift house?","acceptedAnswer":{"@type":"Answer","text":"The system stays with the house and adds resale value. You can also transfer the net-meter connection to the new owner through your DISCOM."}},
+{"@type":"Question","name":"How long does the subsidy take, and who applies?","acceptedAnswer":{"@type":"Answer","text":"We file your PM Surya Ghar application and track it for you. The ₹78,000 central subsidy for 3kW and above is credited directly to your bank account, typically within a few weeks of commissioning."}},
+{"@type":"Question","name":"Does it generate electricity in monsoon and on cloudy days?","acceptedAnswer":{"@type":"Answer","text":"Yes, at reduced output. Generation falls roughly 30-40% on heavy cloud days, and net-metering adjusts for the surplus you export on sunny days."}}
+]}
+</script>
+<style>
+:root{
+  --canvas:#EEF2EC; --ink:#0C3B2E; --primary:#256B4F; --card:#FFFFFF; --tint:#F7F8F3;
+  --muted:#5C6B62; --line:#DCE5DC; --amber:#D9A21B;
+  --radius:24px; --img-radius:20px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Manrope",system-ui,sans-serif;background:var(--canvas);color:var(--ink);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:800;letter-spacing:-0.03em;line-height:1.02;color:var(--ink)}
+h2{font-size:clamp(32px,4.4vw,52px);max-width:14ch}
+h2.wide{max-width:20ch}
+em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-0.01em}
+.micro{font-size:11px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted)}
+.micro .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--amber);margin-right:10px;vertical-align:1px}
+.lead{color:var(--muted);font-size:17px;line-height:1.6;max-width:56ch}
+section{padding:96px 0}
+.num{font-variant-numeric:tabular-nums}
+
+/* ---------- Nav ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(238,242,236,.94);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:32px;height:72px;max-width:1200px;margin:0 auto;padding:0 24px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-0.02em;font-size:18px;white-space:nowrap}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:var(--ink);display:grid;grid-template-columns:1fr 1fr;gap:3px;padding:7px;flex:none}
+.logo-mark i{background:#fff;border-radius:2px}
+.logo-mark i:nth-child(3){background:var(--amber)}
+.logo small{display:block;font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.nav nav{display:flex;gap:28px;margin-left:auto}
+.nav nav a{font-size:15px;font-weight:600;color:var(--muted);padding:10px 2px}
+.nav nav a:hover{color:var(--ink)}
+.nav-phone{margin-left:auto;font-weight:800;font-size:15px;white-space:nowrap}
+.nav nav + .nav-phone{margin-left:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15.5px;border:1px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s;white-space:nowrap}
+.btn-dark{background:var(--primary);color:#fff}
+.btn-dark:hover{background:var(--ink)}
+.btn-outline{background:transparent;color:var(--ink);border-color:#B9CBB9}
+.btn-outline:hover{border-color:var(--ink)}
+.btn svg{flex:none}
+
+/* ---------- Hero ---------- */
+.hero{padding:36px 0 24px}
+.hero-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr}
+.hero-copy{padding:56px 56px 48px;display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.calc-input,.final-grid>div{min-width:0}
+.pill-eyebrow{display:inline-flex;align-items:center;gap:9px;max-width:100%;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);background:var(--tint)}
+.pill-eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--amber);flex:none}
+.hero h1{font-size:clamp(38px,4.6vw,60px);margin:26px 0 20px}
+.hero .lead{margin-bottom:32px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn-hero{background:var(--primary);color:#fff;padding:6px 8px 6px 26px;min-height:56px;font-size:16px}
+.btn-hero:hover{background:var(--ink)}
+.btn-hero .arrow-seg{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:var(--ink);flex:none}
+.btn-wa{min-height:56px}
+.trust-row{display:flex;align-items:center;gap:14px;margin-top:36px;padding-top:24px;border-top:1px solid var(--line);width:100%}
+.avatars{display:flex}
+.avatars span{width:38px;height:38px;border-radius:50%;background:var(--tint);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:var(--primary);margin-left:-8px}
+.avatars span:first-child{margin-left:0;background:var(--primary);color:#fff;border-color:var(--primary)}
+.trust-row p{font-size:14px;color:var(--muted);font-weight:600}
+.trust-row p strong{color:var(--ink)}
+.stars{display:inline-flex;gap:1px;vertical-align:-2px;margin-right:4px}
+.hero-media{position:relative;min-height:520px;background:var(--tint)}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:0;animation:heroZoom 8s ease-out forwards}
+@keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.05)}}
+.data-card{position:absolute;left:20px;bottom:20px;background:#fff;border-radius:16px;padding:18px 20px;max-width:300px}
+.data-card .micro{margin-bottom:8px;display:block}
+.data-card p{font-size:16px;font-weight:800;letter-spacing:-0.01em;line-height:1.45}
+.data-card p .amber{color:#B57E08}
+
+/* ---------- Trust strip ---------- */
+.trust-strip{padding:34px 0 8px}
+.trust-strip .micro{text-align:center;display:block;margin-bottom:18px}
+.brands{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 44px;align-items:center}
+.brands span{font-size:19px;font-weight:800;letter-spacing:-0.02em;color:#8A9A8E;white-space:nowrap}
+.brands span:nth-child(2){font-weight:600}
+.brands span:nth-child(3){letter-spacing:.06em;font-weight:700}
+.brands span:nth-child(4){font-weight:600}
+
+/* ---------- Section heads ---------- */
+.sec-head{max-width:720px;margin-bottom:52px}
+.sec-head .micro{margin-bottom:18px;display:block}
+.sec-head h2{margin-bottom:16px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head.center h2{margin-left:auto;margin-right:auto}
+
+/* ---------- Calculator ---------- */
+.calc-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.calc-input label{display:block;font-weight:800;font-size:19px;letter-spacing:-0.02em;margin-bottom:6px}
+.calc-input .hint{color:var(--muted);font-size:14.5px;margin-bottom:28px}
+.bill-display{font-size:clamp(36px,4vw,48px);font-weight:800;letter-spacing:-0.03em;line-height:1}
+.bill-display small{font-size:16px;color:var(--muted);font-weight:600;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:99px;background:var(--line);margin:26px 0 12px;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:var(--primary);border:4px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--primary);border:4px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer}
+.range-scale{display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--muted)}
+.calc-presets{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.calc-presets button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--tint);font:700 14px "Manrope",sans-serif;color:var(--ink);cursor:pointer}
+.calc-presets button:hover{border-color:var(--primary)}
+.calc-note{margin-top:26px;background:var(--tint);border:1px solid var(--line);border-radius:16px;padding:18px 20px;font-size:14.5px;color:var(--muted)}
+.calc-note strong{color:var(--ink)}
+.calc-outputs{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:var(--img-radius);overflow:hidden}
+.out{padding:22px 22px 18px;background:var(--tint);border-bottom:1px solid var(--line)}
+.out:nth-child(odd){border-right:1px solid var(--line)}
+.out .micro{display:block;margin-bottom:8px;font-size:10.5px}
+.out .val{font-size:24px;font-weight:800;letter-spacing:-0.02em;line-height:1.1}
+.out .val small{font-size:14px;color:var(--muted);font-weight:600}
+.out.big{background:var(--ink);grid-column:1/-1;border-bottom:none;border-right:none}
+.out.big .micro{color:#A9BDB0}
+.out.big .val{color:#fff;font-size:clamp(32px,3.6vw,44px)}
+.out.big .val .amber{color:var(--amber)}
+.calc-cta{grid-column:1/-1;margin-top:28px}
+.calc-cta .btn{width:100%;min-height:58px;font-size:16.5px}
+
+/* ---------- Pricing ---------- */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.price-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:36px 32px;display:flex;flex-direction:column}
+.price-card .kw{font-size:30px;font-weight:800;letter-spacing:-0.03em}
+.price-card .kw-sub{color:var(--muted);font-size:14.5px;font-weight:600;margin-bottom:26px}
+.price-row{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-top:1px solid var(--line);font-size:15px}
+.price-row .k{color:var(--muted);font-weight:600}
+.price-row .v{font-weight:800;text-align:right}
+.price-row.net{border-top:1px solid var(--line);align-items:baseline}
+.price-row.net .v{font-size:26px;letter-spacing:-0.02em}
+.price-row .sub{color:#B57E08}
+.price-meta{margin-top:20px;background:var(--tint);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--muted);font-weight:600}
+.price-meta strong{color:var(--ink)}
+.price-card .btn{margin-top:auto;padding-top:0}
+.price-cta{margin-top:26px;width:100%}
+.price-card.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.price-card.dark .kw,.price-card.dark .price-row .v{color:#fff}
+.price-card.dark .kw-sub,.price-card.dark .price-row .k{color:#A9BDB0}
+.price-card.dark .price-row{border-top-color:#2A5546}
+.price-card.dark .price-row .sub{color:var(--amber)}
+.price-card.dark .price-meta{background:#143F31;color:#A9BDB0}
+.price-card.dark .price-meta strong{color:#fff}
+.price-card.dark .btn{background:#fff;color:var(--ink)}
+.price-card.dark .btn:hover{background:var(--tint)}
+.pop-tag{display:inline-block;background:var(--amber);color:var(--ink);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:7px 13px;margin-bottom:18px}
+.footnote{margin-top:22px;text-align:center;color:var(--muted);font-size:14px;font-weight:600}
+
+/* ---------- Why us (dark) ---------- */
+.panel-dark{background:var(--ink);border-radius:var(--radius);padding:64px;color:#fff}
+.panel-dark h2{color:#fff}
+.panel-dark .micro{color:#A9BDB0}
+.panel-dark .lead{color:#B9CBB9}
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#2A5546;border:1px solid #2A5546;border-radius:var(--img-radius);overflow:hidden;margin-top:44px}
+.why-cell{background:var(--ink);padding:34px}
+.why-cell .icon-box{width:46px;height:46px;border-radius:12px;border:1px solid #2A5546;display:flex;align-items:center;justify-content:center;margin-bottom:20px;color:#fff}
+.why-cell h3{color:#fff;font-size:20px;margin-bottom:10px;letter-spacing:-0.02em}
+.why-cell p{color:#B9CBB9;font-size:15.5px;margin-bottom:18px}
+.why-cell .proof{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+
+/* ---------- Projects ---------- */
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.proj-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.proj-media{aspect-ratio:4/3;overflow:hidden;background:var(--tint)}
+.proj-media img{width:100%;height:100%;object-fit:cover}
+.proj-body{padding:26px 26px 28px}
+.proj-loc{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:6px}
+.proj-loc h3{font-size:21px}
+.proj-loc .kwtag{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--primary);background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:6px 12px;white-space:nowrap}
+.proj-body p{color:var(--muted);font-size:15px}
+.proj-bill{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-weight:800;font-size:16px}
+.proj-bill .from{color:var(--muted);text-decoration:line-through;text-decoration-color:#B9CBB9;font-weight:600}
+.proj-bill .to{color:var(--primary)}
+
+/* ---------- Process ---------- */
+.process-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;position:relative}
+.process-grid::before{content:"";position:absolute;top:23px;left:4%;right:4%;height:1px;background:var(--line)}
+.step{position:relative;padding-right:6px}
+.step-num{width:47px;height:47px;border-radius:50%;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:var(--primary);margin-bottom:20px;position:relative;z-index:1}
+.step:first-child .step-num{background:var(--primary);color:#fff;border-color:var(--primary)}
+.step h3{font-size:18px;margin-bottom:8px}
+.step p{color:var(--muted);font-size:14.5px;line-height:1.55}
+.step .when{display:block;margin-top:12px;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#B57E08}
+
+/* ---------- Testimonials ---------- */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.testi{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:32px;display:flex;flex-direction:column}
+.testi blockquote{font-size:17px;line-height:1.55;font-weight:600;letter-spacing:-0.01em;margin-bottom:24px}
+.testi .person{display:flex;align-items:center;gap:13px;margin-top:auto;padding-top:20px;border-top:1px solid var(--line)}
+.testi .avatar{width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;flex:none}
+.testi .avatar.amber-av{background:var(--amber);color:var(--ink)}
+.testi .person strong{display:block;font-size:15.5px;line-height:1.3}
+.testi .person span{font-size:13.5px;color:var(--muted);font-weight:600}
+.testi .hard-num{margin-top:18px;background:var(--tint);border:1px solid var(--line);border-radius:14px;padding:13px 16px;font-size:14.5px;font-weight:700}
+.testi .hard-num b{color:var(--primary)}
+
+/* ---------- FAQ ---------- */
+.faq-panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;max-width:860px;margin:0 auto}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-btn{width:100%;min-height:64px;background:none;border:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;text-align:left;padding:20px 28px;font:700 17px "Manrope",sans-serif;color:var(--ink);letter-spacing:-0.01em}
+.faq-btn .chev{flex:none;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;transition:transform .3s;color:var(--primary)}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.faq-item.open .faq-body{grid-template-rows:1fr}
+.faq-body > div{overflow:hidden}
+.faq-body p{padding:0 28px 24px;color:var(--muted);font-size:16px;max-width:66ch}
+
+/* ---------- Areas ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.chip{min-height:48px;display:inline-flex;align-items:center;padding:0 22px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:700;font-size:15.5px}
+.chip.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip.light{background:var(--tint);color:var(--muted)}
+
+/* ---------- Final CTA ---------- */
+.final-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+.big-phone{display:block;font-size:clamp(28px,3.4vw,42px);font-weight:800;letter-spacing:-0.03em;color:#fff;margin-top:28px}
+.big-phone small{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#A9BDB0;margin-bottom:8px}
+.final-note{color:#B9CBB9;font-size:15px;margin-top:18px;max-width:44ch}
+.form-card{background:#fff;border-radius:var(--img-radius);padding:34px;color:var(--ink)}
+.form-card h3{font-size:22px;margin-bottom:6px}
+.form-card > p{color:var(--muted);font-size:14.5px;margin-bottom:24px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.field input{width:100%;min-height:52px;border:1px solid var(--line);border-radius:14px;background:var(--tint);padding:0 16px;font:600 16px "Manrope",sans-serif;color:var(--ink)}
+.field input:focus{outline:3px solid var(--amber);outline-offset:1px;border-color:transparent}
+.form-card .btn{width:100%;min-height:56px;margin-top:6px}
+.form-fine{margin-top:14px;text-align:center;font-size:12.5px;color:var(--muted)}
+
+/* ---------- Footer ---------- */
+footer{padding:44px 0 60px}
+.foot{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:32px}
+.foot p{font-size:13.5px;color:var(--muted);font-weight:600;max-width:70ch}
+.foot .demo-note{background:var(--tint);border:1px dashed #B9CBB9;border-radius:12px;padding:12px 16px;font-size:13px;color:var(--muted)}
+
+/* ---------- Mobile sticky bar ---------- */
+.mobile-bar{display:none}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(8px);transition:opacity .6s ease-out,transform .6s ease-out}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1000px){
+  .nav{gap:18px}
+  .nav nav{gap:18px}
+  .nav-phone{font-size:14px}
+  .hero-card{grid-template-columns:1fr}
+  .hero-media{min-height:380px;aspect-ratio:4/3}
+  .hero-media img{object-position:center 62%}
+  .calc-card{grid-template-columns:1fr;gap:36px}
+  .price-grid,.proj-grid,.testi-grid{grid-template-columns:1fr;max-width:540px;margin:0 auto}
+  .process-grid{grid-template-columns:1fr;gap:30px;max-width:480px}
+  .process-grid::before{top:0;bottom:0;left:23px;right:auto;width:1px;height:auto}
+  .step{display:grid;grid-template-columns:47px 1fr;gap:18px}
+  .step-num{margin-bottom:0}
+  .step .when{margin-top:6px}
+  .final-grid{grid-template-columns:1fr;gap:36px}
+  .why-grid{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .nav nav{display:none}
+  .nav{gap:14px}
+  .nav-phone{display:none}
+  section{padding:64px 0}
+  .hero-copy{padding:36px 26px 32px}
+  .calc-card{padding:28px 22px}
+  .panel-dark{padding:36px 24px}
+  .why-cell{padding:26px 22px}
+  .form-card{padding:26px 22px}
+  .data-card{left:14px;bottom:14px;right:14px;max-width:none}
+}
+@media (max-width:560px){
+  .wrap{padding:0 18px}
+  .nav{padding:0 16px;height:64px}
+  .nav .btn{padding:0 16px;min-height:44px;font-size:14px}
+  .logo{font-size:16px}
+  .hero h1{font-size:36px}
+  .pill-eyebrow{font-size:10px;padding:8px 13px}
+  .data-card p{font-size:15px}
+  .brands{gap:10px 28px}
+  .brands span{font-size:17px}
+  .faq-btn{padding:18px 20px;font-size:16px}
+  .faq-body p{padding:0 20px 22px}
+  .big-phone{font-size:30px}
+  .chip{padding:0 18px;font-size:15px}
+  .calc-outputs{grid-template-columns:1fr 1fr}
+  .out{padding:18px 16px 14px}
+  .out .val{font-size:20px}
+  .hero-ctas .btn{width:100%}
+  .trust-row{flex-wrap:wrap}
+  body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+  .mobile-bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  .mobile-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:62px;font-size:12px;font-weight:800;letter-spacing:.02em;color:var(--ink)}
+  .mobile-bar a + a{border-left:1px solid var(--line)}
+  .mobile-bar a.primary{background:var(--primary);color:#fff}
+  .mobile-bar span{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero-media img{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  .faq-body{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#top" aria-label="SuryaKiran Solar — home">
+      <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span>SuryaKiran<small>Solar</small></span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#savings">Savings</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#projects">Projects</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="nav-phone num" href="tel:+919800000000">+91 98XXX XXXXX</a>
+    <a class="btn btn-dark" href="https://wa.me/919800000000?text=Hi%20SuryaKiran%20Solar%2C%20I%20want%20a%20free%20quote%20for%20rooftop%20solar." target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1 · HERO -->
+<div class="hero wrap">
+  <div class="hero-card reveal in">
+    <div class="hero-copy">
+      <span class="pill-eyebrow"><span class="dot"></span>MNRE-registered rooftop solar · Ahmedabad</span>
+      <h1>Your electricity bill, cut by 70% — powered by your own <em>roof.</em></h1>
+      <p class="lead">A 3&nbsp;kW system turns roughly ₹3,600/month of grid bills into ₹900–₹1,100, with the ₹78,000 PM&nbsp;Surya&nbsp;Ghar subsidy credited straight to your bank. Most Ahmedabad homes recover the full cost in about 3 years, then generate nearly free power for 20+ more.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-hero" href="#savings">Calculate my savings
+          <span class="arrow-seg"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="btn btn-outline btn-wa" href="https://wa.me/919800000000?text=Hi%20SuryaKiran%20Solar%2C%20my%20monthly%20bill%20is%20about%20%E2%82%B93%2C500.%20Please%20share%20my%20solar%20estimate." target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          WhatsApp us
+        </a>
+      </div>
+      <div class="trust-row">
+        <div class="avatars" aria-hidden="true"><span>RP</span><span>MS</span><span>AD</span><span>SK</span></div>
+        <p><strong>2,400+ rooftops solarised</strong> · <span class="stars" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="#D9A21B"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#D9A21B"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#D9A21B"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#D9A21B"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="#D9A21B"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></span><strong>4.9 on Google</strong></p>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="images/hero.jpg" alt="Rows of rooftop solar panels on a concrete terrace in Ahmedabad at golden hour" width="900" height="1125" fetchpriority="high">
+      <div class="data-card">
+        <span class="micro">Typical 3 kW home</span>
+        <p><span class="num">3 kW</span> · <span class="num">₹87,000</span> net after subsidy · <span class="amber num">~3 yr payback</span></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 2 · TRUST STRIP -->
+<div class="trust-strip wrap reveal">
+  <span class="micro">We install</span>
+  <div class="brands" aria-label="Brands we install: Waaree, Tata Power Solar, Luminous and Goldi Solar">
+    <span>Waaree</span><span>TATA POWER SOLAR</span><span>LUMINOUS</span><span>Goldi Solar</span>
+  </div>
+</div>
+
+<!-- 3 · CALCULATOR -->
+<section id="savings">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="micro"><span class="dot"></span>Savings calculator</span>
+      <h2>See what solar does to <em>your</em> bill</h2>
+      <p class="lead">One number is enough — your current monthly bill. We size the system to offset about 80% of it, using 1&nbsp;kW ≈ 120 units/month at roughly ₹8/unit.</p>
+    </div>
+    <div class="calc-card reveal">
+      <div class="calc-input">
+        <label for="billRange">Monthly electricity bill</label>
+        <p class="hint">Check last month&rsquo;s PGVCL / MGVCL bill. Use the slider or tap a range.</p>
+        <p class="bill-display num"><small>₹</small> <span id="billOut">3,500</span><small> /month</small></p>
+        <input type="range" id="billRange" min="500" max="10000" step="100" value="3500" aria-describedby="billOut">
+        <div class="range-scale num"><span>₹500</span><span>₹10,000</span></div>
+        <div class="calc-presets" role="group" aria-label="Quick bill amounts">
+          <button type="button" data-bill="1200">₹1,200</button>
+          <button type="button" data-bill="3500">₹3,500</button>
+          <button type="button" data-bill="6200">₹6,200</button>
+          <button type="button" data-bill="8500">₹8,500</button>
+        </div>
+        <div class="calc-note"><strong>How we size it:</strong> 1&nbsp;kW ≈ 120 units/month. Gross cost ≈ ₹55,000/kW, minus PM&nbsp;Surya&nbsp;Ghar subsidy — ₹30,000 (1&nbsp;kW), ₹60,000 (2&nbsp;kW), ₹78,000 (3&nbsp;kW+). Your exact quote is confirmed after a free site survey.</div>
+      </div>
+      <div>
+        <div class="calc-outputs" aria-live="polite">
+          <div class="out"><span class="micro">Recommended system</span><p class="val num" id="outKw">3 <small>kW</small></p></div>
+          <div class="out"><span class="micro">Net cost after subsidy</span><p class="val num" id="outNet">₹87,000</p></div>
+          <div class="out"><span class="micro">Units generated</span><p class="val num" id="outUnits">360 <small>/month</small></p></div>
+          <div class="out"><span class="micro">Monthly saving</span><p class="val num" id="outMonthly">₹2,880</p></div>
+          <div class="out"><span class="micro">Payback period</span><p class="val num" id="outPayback">2 yrs 6 mo</p></div>
+          <div class="out"><span class="micro">Gross cost before subsidy</span><p class="val num" id="outGross">₹1,65,000</p></div>
+          <div class="out big"><span class="micro">Estimated saving over 25 years</span><p class="val num"><span id="out25">₹7,77,000</span></p></div>
+        </div>
+        <div class="calc-cta">
+          <a id="calcWa" class="btn btn-dark" href="https://wa.me/919800000000?text=Hi%20SuryaKiran%20Solar%2C%20my%20monthly%20bill%20is%20%E2%82%B93%2C500.%20Recommended%3A%203%20kW.%20Please%20share%20my%20exact%20quote." target="_blank" rel="noopener">
+            Get my exact quote on WhatsApp
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · PRICING -->
+<section id="pricing" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="micro"><span class="dot"></span>Transparent pricing</span>
+      <h2>Honest prices, <em>subsidy</em> shown upfront</h2>
+      <p class="lead">No &ldquo;call for price&rdquo; games. Every card shows the gross price, the PM&nbsp;Surya&nbsp;Ghar subsidy, and what you actually pay.</p>
+    </div>
+    <div class="price-grid">
+      <article class="price-card reveal">
+        <p class="kw num">1 kW</p><p class="kw-sub">For smaller homes &amp; tighter terraces</p>
+        <div class="price-row"><span class="k">Gross price</span><span class="v num">₹55,000</span></div>
+        <div class="price-row"><span class="k">PM Surya Ghar subsidy</span><span class="v sub num">− ₹30,000</span></div>
+        <div class="price-row net"><span class="k">You pay</span><span class="v num">₹25,000</span></div>
+        <div class="price-row"><span class="k">Generates</span><span class="v num">~120 units/mo</span></div>
+        <div class="price-meta">Best if your bill is <strong class="num">₹800–₹1,500/mo</strong> · needs ~100 sq ft of shadow-free roof.</div>
+        <a class="btn btn-outline price-cta" href="https://wa.me/919800000000?text=Hi%2C%20I%27m%20interested%20in%20the%201%20kW%20system%20at%20%E2%82%B925%2C000%20net.%20Please%20share%20details." target="_blank" rel="noopener">Ask about 1 kW</a>
+      </article>
+      <article class="price-card dark reveal d1">
+        <span class="pop-tag">Most homes pick this</span>
+        <p class="kw num">3 kW</p><p class="kw-sub">The sweet spot for a typical family home</p>
+        <div class="price-row"><span class="k">Gross price</span><span class="v num">₹1,65,000</span></div>
+        <div class="price-row"><span class="k">PM Surya Ghar subsidy</span><span class="v sub num">− ₹78,000</span></div>
+        <div class="price-row net"><span class="k">You pay</span><span class="v num">₹87,000</span></div>
+        <div class="price-row"><span class="k">Generates</span><span class="v num">~360 units/mo</span></div>
+        <div class="price-meta">Best if your bill is <strong class="num">₹2,500–₹4,500/mo</strong> · needs ~300 sq ft of shadow-free roof.</div>
+        <a class="btn btn-dark price-cta" href="https://wa.me/919800000000?text=Hi%2C%20I%27m%20interested%20in%20the%203%20kW%20system%20at%20%E2%82%B987%2C000%20net.%20Please%20share%20details." target="_blank" rel="noopener">Ask about 3 kW</a>
+      </article>
+      <article class="price-card reveal d2">
+        <p class="kw num">5 kW</p><p class="kw-sub">For larger homes &amp; AC-heavy summers</p>
+        <div class="price-row"><span class="k">Gross price</span><span class="v num">₹2,75,000</span></div>
+        <div class="price-row"><span class="k">PM Surya Ghar subsidy</span><span class="v sub num">− ₹78,000</span></div>
+        <div class="price-row net"><span class="k">You pay</span><span class="v num">₹1,97,000</span></div>
+        <div class="price-row"><span class="k">Generates</span><span class="v num">~600 units/mo</span></div>
+        <div class="price-meta">Best if your bill is <strong class="num">₹4,500–₹7,500/mo</strong> · needs ~500 sq ft of shadow-free roof.</div>
+        <a class="btn btn-outline price-cta" href="https://wa.me/919800000000?text=Hi%2C%20I%27m%20interested%20in%20the%205%20kW%20system%20at%20%E2%82%B91%2C97%2C000%20net.%20Please%20share%20details." target="_blank" rel="noopener">Ask about 5 kW</a>
+      </article>
+    </div>
+    <p class="footnote">Indicative prices incl. structure, inverter, installation &amp; net-metering paperwork. Final quote fixed after site survey — no surprises later.</p>
+  </div>
+</section>
+
+<!-- 5 · WHY US -->
+<section id="why" style="padding-top:0">
+  <div class="wrap">
+    <div class="panel-dark reveal">
+      <span class="micro"><span class="dot"></span>Why SuryaKiran</span>
+      <h2 style="margin:16px 0 14px">Four promises, <em>kept</em> in writing</h2>
+      <p class="lead">Not a list of adjectives — four things we put on your quotation before you pay a rupee.</p>
+      <div class="why-grid">
+        <div class="why-cell">
+          <div class="icon-box"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>MNRE-registered vendor</h3>
+          <p>Subsidy applied &amp; tracked for you — we file the PM&nbsp;Surya&nbsp;Ghar application and chase it until the money lands in your bank.</p>
+          <span class="proof num">2,400+ subsidy files credited</span>
+        </div>
+        <div class="why-cell">
+          <div class="icon-box"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+          <h3>5-year free maintenance</h3>
+          <p>Panel warranty* of 12 years, cleaning guidance, and free service visits for the first 5 years — printed on your invoice.</p>
+          <span class="proof num">₹0 maintenance cost · 5 years</span>
+        </div>
+        <div class="why-cell">
+          <div class="icon-box"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></div>
+          <h3>DISCOM net-metering, end-to-end</h3>
+          <p>PGVCL / MGVCL paperwork, joint inspection and net-meter installation handled by our team — you just sign where we point.</p>
+          <span class="proof num">Net meter in 15–30 days typical</span>
+        </div>
+        <div class="why-cell">
+          <div class="icon-box"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5 9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></div>
+          <h3>No-drill mounting</h3>
+          <p>Zero roof leakage: ballast-mounted, certified structure with no screws through your terrace waterproofing.</p>
+          <span class="proof num">Wind-rated to 160 km/h</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · PROJECTS -->
+<section id="projects" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="micro"><span class="dot"></span>Recent installations</span>
+      <h2>Real rooftops, <em>real</em> bills</h2>
+      <p class="lead">Installed across Ahmedabad and Gandhinagar in the last 12 months. Bill amounts from customers&rsquo; actual statements, shared with permission.</p>
+    </div>
+    <div class="proj-grid">
+      <article class="proj-card reveal">
+        <div class="proj-media"><img src="images/project-bopal.jpg" alt="5 kW rooftop solar installation on a house terrace in Bopal, Ahmedabad" loading="lazy" width="800" height="600"></div>
+        <div class="proj-body">
+          <div class="proj-loc"><h3>Bopal</h3><span class="kwtag num">5 kW</span></div>
+          <p>Two-storey home, south-facing terrace. Installed in 2 days, net meter in 19 days.</p>
+          <p class="proj-bill num">Bill: <span class="from">₹6,200</span> → <span class="to">₹1,480/mo</span></p>
+        </div>
+      </article>
+      <article class="proj-card reveal d1">
+        <div class="proj-media"><img src="images/project-install.jpg" alt="Technician mounting solar panels on an aluminium structure during installation" loading="lazy" width="800" height="600"></div>
+        <div class="proj-body">
+          <div class="proj-loc"><h3>Satellite</h3><span class="kwtag num">3 kW</span></div>
+          <p>Mid-rise society terrace. No-drill ballast mounting over existing waterproofing.</p>
+          <p class="proj-bill num">Bill: <span class="from">₹3,850</span> → <span class="to">₹920/mo</span></p>
+        </div>
+      </article>
+      <article class="proj-card reveal d2">
+        <div class="proj-media"><img src="images/project-home.jpg" alt="Compact 3 kW rooftop solar system on a home terrace in Gandhinagar" loading="lazy" width="800" height="600"></div>
+        <div class="proj-body">
+          <div class="proj-loc"><h3>Gandhinagar</h3><span class="kwtag num">3 kW</span></div>
+          <p>Bungalow with evening shade from a neem tree — panels shifted to the sunny zone.</p>
+          <p class="proj-bill num">Bill: <span class="from">₹4,100</span> → <span class="to">₹1,050/mo</span></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · PROCESS -->
+<section id="process" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="micro"><span class="dot"></span>How it works</span>
+      <h2>From survey to subsidy in <em>five</em> steps</h2>
+    </div>
+    <div class="process-grid reveal">
+      <div class="step"><div class="step-num">1</div><div><h3>Free site survey</h3><p>We measure your roof, check shadow, structure strength and DISCOM supply point.</p><span class="when num">Day 0 · Free</span></div></div>
+      <div class="step"><div class="step-num">2</div><div><h3>Design + fixed quote</h3><p>Panel layout and a written, fixed-price quotation. The price we sign is the price you pay.</p><span class="when num">Day 1–2</span></div></div>
+      <div class="step"><div class="step-num">3</div><div><h3>Subsidy application filed</h3><p>Your PM&nbsp;Surya&nbsp;Ghar application is submitted and tracked by our team, end to end.</p><span class="when num">Day 2–3</span></div></div>
+      <div class="step"><div class="step-num">4</div><div><h3>Installation</h3><p>No-drill mounting and panels fitted by our in-house crew. Most homes are done quickly.</p><span class="when num">1–2 days</span></div></div>
+      <div class="step"><div class="step-num">5</div><div><h3>Net-meter commissioned</h3><p>DISCOM inspection, net meter fitted, subsidy credited to your bank account.</p><span class="when num">15–30 days</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · TESTIMONIALS -->
+<section id="stories" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="micro"><span class="dot"></span>Customer stories</span>
+      <h2>Neighbours who <em>already</em> switched</h2>
+    </div>
+    <div class="testi-grid">
+      <article class="testi reveal">
+        <blockquote>&ldquo;My bill dropped from ₹3,600 to about ₹950. The subsidy tracking was the part I feared most — SuryaKiran handled every update on WhatsApp.&rdquo;</blockquote>
+        <div class="hard-num num">Payback in <b>2 yrs 8 mo</b> · 3 kW, Bopal</div>
+        <div class="person"><span class="avatar">RP</span><div><strong>Rakesh Patel</strong><span>Bopal, Ahmedabad</span></div></div>
+      </article>
+      <article class="testi reveal d1">
+        <blockquote>&ldquo;Two ACs run all afternoon in May and the meter barely moves. Cleaning takes me ten minutes with a soft brush and water.&rdquo;</blockquote>
+        <div class="hard-num num">Bill: ₹4,200 → <b>₹980/mo</b> · 3 kW, Satellite</div>
+        <div class="person"><span class="avatar amber-av">MS</span><div><strong>Meena Shah</strong><span>Satellite, Ahmedabad</span></div></div>
+      </article>
+      <article class="testi reveal d2">
+        <blockquote>&ldquo;Quotation to net meter took 26 days. ₹78,000 subsidy was in my account before the second billing cycle closed.&rdquo;</blockquote>
+        <div class="hard-num num">Subsidy credited in <b>47 days</b> · 5 kW, Gandhinagar</div>
+        <div class="person"><span class="avatar">AD</span><div><strong>Arvind Desai</strong><span>Sector 21, Gandhinagar</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · FAQ -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="micro"><span class="dot"></span>Questions</span>
+      <h2>Straight answers, <em>no</em> sales talk</h2>
+    </div>
+    <div class="faq-panel reveal">
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">What if part of my roof stays in shadow?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-body"><div><p>We map the shadow during your free survey — usually a water tank, parapet or a tree. Panels go on the sunniest zone first, and we size strings so one shaded panel doesn&rsquo;t drag down the rest. If less than ~100 sq ft per kW is usable, we&rsquo;ll tell you honestly and size the system to the roof, not to a sales target.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">How much maintenance and cleaning does it need?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-body"><div><p>Very little. Clean panels with soft water and a soft brush twice a month — about 10 minutes for a 3&nbsp;kW system. Dust-heavy stretches in April–May may need an extra clean. Our 5-year free maintenance visits cover inspection, tightening and inverter health checks.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">Will installation cause roof leakage or drilling?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-body"><div><p>No drilling on concrete terraces. We use a ballast-mounted structure that sits on your slab with weight, leaving waterproofing untouched and wind-rated to 160&nbsp;km/h. For sheet-metal or tiled roofs we use clamps designed for that surface — confirmed at survey before anything is fixed.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">What happens if I shift house?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-body"><div><p>The system stays with the house and typically adds resale value — buyers understand a ₹3,000/month lower bill. The net-meter connection can be transferred to the new owner through your DISCOM with a simple application. If you move within our service area, ask us about relocating the plant.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">How long does the subsidy take, and who applies?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-body"><div><p>We apply for you. After commissioning and DISCOM approval, the central subsidy — ₹30,000 for 1&nbsp;kW, ₹60,000 for 2&nbsp;kW and ₹78,000 for 3&nbsp;kW and above — is credited directly to your bank account. Most of our customers see it within a few weeks; we track the file and update you on WhatsApp at every stage.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">Does it generate electricity in monsoon and on cloudy days?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-body"><div><p>Yes, at reduced output — generation falls roughly 30–40% on heavy cloud days. That&rsquo;s exactly why net-metering matters: surplus exported on sunny days is adjusted against cloudy-day consumption in the same billing cycle. Your annual saving holds even with a full Ahmedabad monsoon in the mix.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · SERVICE AREAS -->
+<section id="areas" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="micro"><span class="dot"></span>Service areas</span>
+      <h2>Serving <em>Ahmedabad</em> &amp; beyond</h2>
+      <p class="lead">Free site surveys within 25 km of Ahmedabad. For projects further out, WhatsApp us your location and monthly bill.</p>
+    </div>
+    <div class="chips reveal">
+      <span class="chip primary">Ahmedabad</span><span class="chip">Gandhinagar</span><span class="chip">Sanand</span><span class="chip">Bopal</span><span class="chip">Vatva</span><span class="chip light">+ surrounding Gujarat districts</span>
+    </div>
+  </div>
+</section>
+
+<!-- 11 · FINAL CTA -->
+<section id="quote" style="padding-top:0">
+  <div class="wrap">
+    <div class="panel-dark reveal">
+      <div class="final-grid">
+        <div>
+          <span class="micro"><span class="dot"></span>Get your exact quote</span>
+          <h2 style="margin:16px 0 14px">See what solar does to <em>your</em> bill.</h2>
+          <p class="lead">Tell us your monthly bill and we&rsquo;ll reply on WhatsApp with the exact system size, net cost after subsidy, and a survey slot this week.</p>
+          <a class="big-phone num" href="tel:+919800000000"><small>Call or WhatsApp · Demo number</small>+91 98XXX XXXXX</a>
+          <p class="final-note">Mon–Sat, 9 am–7 pm. Survey is free, with no obligation to buy.</p>
+        </div>
+        <form class="form-card" id="quoteForm">
+          <h3>Request a callback</h3>
+          <p>Submits straight to WhatsApp — no spam calls, promise.</p>
+          <div class="field"><label for="fName">Name</label><input id="fName" name="name" type="text" autocomplete="name" placeholder="e.g. Rakesh Patel" required></div>
+          <div class="field"><label for="fMobile">Mobile</label><input id="fMobile" name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="10-digit mobile number" pattern="[0-9 +\-]{10,}" required></div>
+          <div class="field"><label for="fCity">City</label><input id="fCity" name="city" type="text" autocomplete="address-level2" placeholder="e.g. Ahmedabad" required></div>
+          <div class="field"><label for="fBill">Monthly electricity bill (₹)</label><input id="fBill" name="bill" type="number" min="500" max="50000" step="100" placeholder="e.g. 3500" required></div>
+          <button class="btn btn-dark" type="submit">Send on WhatsApp
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p class="form-fine">Demo form — replace the number to receive enquiries.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>SuryaKiran Solar (demo) · MNRE-registered rooftop solar vendor, Ahmedabad, Gujarat · Residential &amp; small commercial rooftops across Ahmedabad, Gandhinagar, Sanand, Bopal and Vatva.</p>
+    <p class="demo-note">Demo placeholders to replace before launch: phone / WhatsApp number (+91 98XXX XXXXX) and indicative prices. *Panel warranty terms as per manufacturer.</p>
+  </div>
+</footer>
+
+<!-- Mobile sticky bar -->
+<div class="mobile-bar" aria-label="Quick actions">
+  <a href="tel:+919800000000"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Call</span></a>
+  <a href="https://wa.me/919800000000?text=Hi%20SuryaKiran%20Solar%2C%20I%20want%20a%20free%20rooftop%20solar%20quote." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>WhatsApp</span></a>
+  <a class="primary" href="#savings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01"/></svg><span>Calculate</span></a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var WA_NUMBER = "919800000000"; /* DEMO placeholder — replace with the business WhatsApp number */
+  var inr = function(n){ return Math.round(n).toLocaleString("en-IN"); };
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- Reveal on scroll ---------- */
+  var revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !reduceMotion) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, {threshold: 0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add("in"); });
+  }
+
+  /* ---------- Calculator ---------- */
+  var range = document.getElementById("billRange");
+  var billOut = document.getElementById("billOut");
+  var outKw = document.getElementById("outKw"), outNet = document.getElementById("outNet"),
+      outUnits = document.getElementById("outUnits"), outMonthly = document.getElementById("outMonthly"),
+      outPayback = document.getElementById("outPayback"), outGross = document.getElementById("outGross"),
+      out25 = document.getElementById("out25"), calcWa = document.getElementById("calcWa");
+  var STEPS = [1,2,3,4,5,6,7,8,10];
+  var anim = null, displayed = null;
+
+  function subsidyFor(kw){ return kw === 1 ? 30000 : kw === 2 ? 60000 : 78000; }
+  function compute(bill){
+    var consumption = bill / 8;                 /* ~₹8 / unit */
+    var target = consumption * 0.80;            /* size to offset ~80% */
+    var kw = STEPS[STEPS.length - 1];
+    for (var i = 0; i < STEPS.length; i++){ if (STEPS[i] >= target / 120){ kw = STEPS[i]; break; } }
+    var generation = kw * 120;
+    var gross = kw * 55000;
+    var net = gross - subsidyFor(kw);
+    var monthlySaving = Math.min(generation * 8, bill * 0.85);
+    var paybackMonths = Math.max(1, Math.round(net / monthlySaving));
+    var saving25 = monthlySaving * 12 * 25 - net;
+    return {kw:kw, generation:generation, gross:gross, net:net, monthlySaving:monthlySaving,
+            paybackMonths:paybackMonths, saving25:saving25};
+  }
+  function fmtPayback(m){
+    var y = Math.floor(m / 12), mo = m % 12;
+    if (y === 0) return mo + " mo";
+    if (mo === 0) return y + " yr";
+    return y + " yrs " + mo + " mo";
+  }
+  function render(c, bill, animate){
+    var targets = {
+      kw: c.kw, net: c.net, units: c.generation,
+      monthly: c.monthlySaving, gross: c.gross, s25: c.saving25
+    };
+    if (!animate || reduceMotion){ displayed = targets; paint(targets, c, bill); return; }
+    if (anim) cancelAnimationFrame(anim);
+    var from = displayed || targets, start = null;
+    var stepFn = function(ts){
+      if (!start) start = ts;
+      var t = Math.min(1, (ts - start) / 380), e = 1 - Math.pow(1 - t, 3), cur = {};
+      Object.keys(targets).forEach(function(k){ cur[k] = from[k] + (targets[k] - from[k]) * e; });
+      displayed = cur; paint(cur, c, bill);
+      if (t < 1) anim = requestAnimationFrame(stepFn);
+    };
+    anim = requestAnimationFrame(stepFn);
+  }
+  function paint(v, c, bill){
+    billOut.textContent = inr(bill);
+    outKw.innerHTML = Math.round(v.kw) + " <small>kW</small>";
+    outNet.textContent = "₹" + inr(v.net);
+    outUnits.innerHTML = inr(Math.round(v.units)) + " <small>/month</small>";
+    outMonthly.textContent = "₹" + inr(Math.round(v.monthly));
+    outPayback.textContent = fmtPayback(c.paybackMonths);
+    outGross.textContent = "₹" + inr(Math.round(v.gross));
+    out25.textContent = "₹" + inr(Math.round(v.s25));
+    range.setAttribute("aria-valuetext", "Monthly bill ₹" + inr(bill) + ", recommended " + c.kw + "kW, net cost ₹" + inr(c.net));
+    var msg = "Hi SuryaKiran Solar, my monthly bill is ₹" + inr(bill) + ". Recommended: " + c.kw + " kW (net ₹" + inr(c.net) + " after subsidy, saving ~₹" + inr(c.monthlySaving) + "/month). Please share my exact quote.";
+    calcWa.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg);
+  }
+  function paintTrack(){
+    var pct = ((range.value - range.min) / (range.max - range.min)) * 100;
+    range.style.background = "linear-gradient(to right, #256B4F " + pct + "%, #DCE5DC " + pct + "%)";
+  }
+  function update(animate){
+    var bill = parseInt(range.value, 10);
+    paintTrack();
+    render(compute(bill), bill, animate);
+  }
+  range.addEventListener("input", function(){ update(true); });
+  document.querySelectorAll(".calc-presets button").forEach(function(b){
+    b.addEventListener("click", function(){ range.value = b.dataset.bill; update(true); range.focus({preventScroll:true}); });
+  });
+  update(false);
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var btn = item.querySelector(".faq-btn");
+    btn.addEventListener("click", function(){
+      var open = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* ---------- Quote form -> WhatsApp ---------- */
+  document.getElementById("quoteForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var g = function(id){ return document.getElementById(id).value.trim(); };
+    var bill = parseInt(g("fBill"), 10) || 0;
+    var c = bill ? compute(bill) : null;
+    var lines = [
+      "Hi SuryaKiran Solar, I'd like an exact rooftop solar quote.",
+      "Name: " + g("fName"),
+      "Mobile: " + g("fMobile"),
+      "City: " + g("fCity"),
+      "Monthly bill: ₹" + inr(bill)
+    ];
+    if (c) lines.push("Indicative size: " + c.kw + " kW, net ~₹" + inr(c.net) + " after subsidy.");
+    window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(lines.join("\n")), "_blank");
+  });
+})();
+</script>
+</body>
+</html>
